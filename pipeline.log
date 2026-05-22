@@ -1,0 +1,82 @@
+[*] 데이터 로드 중: /home/leggo/AIResearch/VOGBasedDetectionSystem/data
+[*] Processed 278 CSV files
+[XAI] Significant pixels: 14.5% (p<0.05, Welch t-test, n_HC=14, n_MCI=23)
+[+] Difference Map 저장됨: ../xai_difference_map.png
+[*] 총 5736개 CWT 샘플 (HC: 2495, MCI: 3241)
+[+] Calibration data saved: int8_calibration_data.npy  (200 tensors)
+[*] 학습 시작 (디바이스: cuda)
+[*] Train subjects: HC=10, MCI=16 | Val subjects: HC=4, MCI=7
+[*] Focal Loss (γ=2.0) — HC weight: 1.149, MCI weight: 0.885
+Epoch [01/50] | Train Acc: 50.30% | Val Acc: 49.54% | Val Loss: 0.1710 | LR: 9.99e-04
+Epoch [02/50] | Train Acc: 52.77% | Val Acc: 55.02% | Val Loss: 0.1694 | LR: 9.96e-04
+Epoch [03/50] | Train Acc: 51.98% | Val Acc: 49.54% | Val Loss: 0.1712 | LR: 9.91e-04
+Epoch [04/50] | Train Acc: 55.00% | Val Acc: 48.90% | Val Loss: 0.1715 | LR: 9.84e-04
+Epoch [05/50] | Train Acc: 54.27% | Val Acc: 56.64% | Val Loss: 0.1680 | LR: 9.76e-04
+Epoch [06/50] | Train Acc: 54.85% | Val Acc: 54.27% | Val Loss: 0.1689 | LR: 9.65e-04
+Epoch [07/50] | Train Acc: 54.73% | Val Acc: 49.08% | Val Loss: 0.1720 | LR: 9.52e-04
+Epoch [08/50] | Train Acc: 55.55% | Val Acc: 47.63% | Val Loss: 0.1734 | LR: 9.38e-04
+Epoch [09/50] | Train Acc: 55.23% | Val Acc: 53.41% | Val Loss: 0.1697 | LR: 9.22e-04
+Epoch [10/50] | Train Acc: 56.10% | Val Acc: 53.75% | Val Loss: 0.1686 | LR: 9.05e-04
+Epoch [11/50] | Train Acc: 56.27% | Val Acc: 51.33% | Val Loss: 0.1700 | LR: 8.85e-04
+Epoch [12/50] | Train Acc: 55.98% | Val Acc: 47.52% | Val Loss: 0.1738 | LR: 8.64e-04
+Epoch [13/50] | Train Acc: 56.83% | Val Acc: 47.52% | Val Loss: 0.1738 | LR: 8.42e-04
+Epoch [14/50] | Train Acc: 56.83% | Val Acc: 53.00% | Val Loss: 0.1697 | LR: 8.19e-04
+Epoch [15/50] | Train Acc: 56.02% | Val Acc: 49.25% | Val Loss: 0.1728 | LR: 7.94e-04
+Epoch [16/50] | Train Acc: 56.12% | Val Acc: 51.62% | Val Loss: 0.1699 | LR: 7.68e-04
+Epoch [17/50] | Train Acc: 56.10% | Val Acc: 49.71% | Val Loss: 0.1719 | LR: 7.41e-04
+Epoch [18/50] | Train Acc: 58.25% | Val Acc: 46.48% | Val Loss: 0.1748 | LR: 7.13e-04
+Epoch [19/50] | Train Acc: 57.83% | Val Acc: 52.77% | Val Loss: 0.1690 | LR: 6.84e-04
+Epoch [20/50] | Train Acc: 57.12% | Val Acc: 50.29% | Val Loss: 0.1727 | LR: 6.55e-04
+Epoch [21/50] | Train Acc: 57.15% | Val Acc: 50.75% | Val Loss: 0.1698 | LR: 6.24e-04
+Epoch [22/50] | Train Acc: 57.65% | Val Acc: 52.60% | Val Loss: 0.1711 | LR: 5.94e-04
+Epoch [23/50] | Train Acc: 58.17% | Val Acc: 52.19% | Val Loss: 0.1705 | LR: 5.63e-04
+Epoch [24/50] | Train Acc: 58.58% | Val Acc: 50.23% | Val Loss: 0.1717 | LR: 5.31e-04
+Epoch [25/50] | Train Acc: 58.38% | Val Acc: 49.48% | Val Loss: 0.1729 | LR: 5.00e-04
+Epoch [26/50] | Train Acc: 57.27% | Val Acc: 50.52% | Val Loss: 0.1712 | LR: 4.69e-04
+Epoch [27/50] | Train Acc: 59.33% | Val Acc: 50.23% | Val Loss: 0.1726 | LR: 4.37e-04
+Epoch [28/50] | Train Acc: 58.83% | Val Acc: 51.73% | Val Loss: 0.1712 | LR: 4.06e-04
+Epoch [29/50] | Train Acc: 60.00% | Val Acc: 49.31% | Val Loss: 0.1759 | LR: 3.76e-04
+Epoch [30/50] | Train Acc: 60.12% | Val Acc: 47.86% | Val Loss: 0.1775 | LR: 3.45e-04
+[Early stop] 개선 없음 25 epochs — 학습 종료.
+[+] 학습 완료. Best val loss: 0.1680 → 'best_edge_cwt_model.pth' 저장됨.
+[*] Stratified Monte Carlo Group Eval — 30 splits, device=cuda
+
+  [01/30] Acc=0.600  Sens=0.857  Spec=0.000  AUROC=0.476
+  [02/30] Acc=0.500  Sens=0.429  Spec=0.667  AUROC=0.476
+  [03/30] Acc=0.500  Sens=0.286  Spec=1.000  AUROC=0.571
+  [04/30] Acc=0.700  Sens=0.857  Spec=0.333  AUROC=0.667
+  [05/30] Acc=0.600  Sens=0.429  Spec=1.000  AUROC=0.619
+  [06/30] Acc=0.500  Sens=0.714  Spec=0.000  AUROC=0.667
+  [07/30] Acc=0.500  Sens=0.571  Spec=0.333  AUROC=0.476
+  [08/30] Acc=0.400  Sens=0.143  Spec=1.000  AUROC=0.667
+  [09/30] Acc=0.700  Sens=0.857  Spec=0.333  AUROC=0.524
+  [10/30] Acc=0.700  Sens=0.857  Spec=0.333  AUROC=0.333
+  [11/30] Acc=0.500  Sens=0.429  Spec=0.667  AUROC=0.476
+  [12/30] Acc=0.700  Sens=0.857  Spec=0.333  AUROC=0.810
+  [13/30] Acc=0.700  Sens=0.857  Spec=0.333  AUROC=0.524
+  [14/30] Acc=0.600  Sens=0.857  Spec=0.000  AUROC=0.429
+  [15/30] Acc=0.500  Sens=0.286  Spec=1.000  AUROC=0.667
+  [16/30] Acc=0.600  Sens=0.857  Spec=0.000  AUROC=0.238
+  [17/30] Acc=0.400  Sens=0.571  Spec=0.000  AUROC=0.286
+  [18/30] Acc=0.500  Sens=0.571  Spec=0.333  AUROC=0.571
+  [19/30] Acc=0.600  Sens=0.714  Spec=0.333  AUROC=0.524
+  [20/30] Acc=0.500  Sens=0.429  Spec=0.667  AUROC=0.524
+  [21/30] Acc=0.600  Sens=0.714  Spec=0.333  AUROC=0.714
+  [22/30] Acc=0.300  Sens=0.143  Spec=0.667  AUROC=0.524
+  [23/30] Acc=0.300  Sens=0.429  Spec=0.000  AUROC=0.429
+  [24/30] Acc=0.300  Sens=0.143  Spec=0.667  AUROC=0.429
+  [25/30] Acc=0.700  Sens=0.714  Spec=0.667  AUROC=0.571
+  [26/30] Acc=0.200  Sens=0.000  Spec=0.667  AUROC=0.667
+  [27/30] Acc=0.800  Sens=0.857  Spec=0.667  AUROC=0.667
+  [28/30] Acc=0.500  Sens=0.571  Spec=0.333  AUROC=0.476
+  [29/30] Acc=0.600  Sens=0.429  Spec=1.000  AUROC=0.714
+  [30/30] Acc=0.700  Sens=0.857  Spec=0.333  AUROC=0.714
+
+============================================================
+  Stratified Monte Carlo Eval (Acc: 0.543 ± 0.143)
+============================================================
+
+[*] 추론 시작: PD VOG -_Horizontal Saccade B.csv
+[>] Saccade 이벤트 수: 9
+[>] 앙상블 진단: Mild Cognitive Impairment (MCI)
+[>] MCI 확률: 50.06%
